@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rudraksh Sitoke — Student &amp; Open-Source Builder</title>
+  <meta name="description" content="Portfolio of Rudraksh Sitoke — B.Tech CS student, ListenBrainz contributor, and Communications Intern at MetaBrainz Foundation." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <script>
+    if (localStorage.getItem("theme") === "dark") {
+      document.body.classList.add("dark");
+    }
+  </script>
+
+  <!-- ========== NAVBAR ========== -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="logo">
+        <span class="logo-box">RS</span>
+        <span class="logo-text">Rudraksh</span>
+      </a>
+
+      <nav id="nav-links" class="nav-links" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Say Hi</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle dark mode" title="Toggle theme">
+          🌙
+        </button>
+        <button id="menu-toggle" class="icon-btn menu-btn" type="button" aria-label="Toggle menu" aria-expanded="false">
+          ☰
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ========== SPLIT HERO ========== -->
+    <section id="home" class="hero container">
+      <div class="hero-left">
+        <span class="status-pill">
+          <span class="status-dot"></span>
+          B.Tech CS &middot; NST (S-VYASA), Bengaluru
+        </span>
+
+        <h1>
+          Hey, I&rsquo;m<br />
+          <span class="highlight">Rudraksh</span> Sitoke!
+        </h1>
+
+        <p class="hero-text">
+          First-year CS student learning by shipping in the open. I contribute to
+          <strong>ListenBrainz</strong>, intern at <strong>MetaBrainz Foundation</strong>,
+          and play a lot of football.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="assets/Rudraksh_Sitoke_Resume.pdf" target="_blank" rel="noopener" class="btn btn-cobalt">
+            View Resume &#8599;
+          </a>
+          <a href="#projects" class="btn btn-sun">
+            See Projects &darr;
+          </a>
+        </div>
+      </div>
+
+      <!-- Fun "Player Card / Now Board" instead of generic stat boxes -->
+      <aside class="hero-card" aria-label="Quick snapshot">
+        <div class="hero-card-top">
+          <span class="card-badge">SNAPSHOT // 2026</span>
+          <span class="card-dots"><i></i><i></i><i></i></span>
+        </div>
+        <ul class="snapshot-list">
+          <li>
+            <span class="snap-tag tag-mint">INTERN</span>
+            <span>Comms &amp; Mod @ <strong>MetaBrainz</strong></span>
+          </li>
+          <li>
+            <span class="snap-tag tag-cobalt">CODE</span>
+            <span><strong>3 merged PRs</strong> in ListenBrainz</span>
+          </li>
+          <li>
+            <span class="snap-tag tag-coral">WIN</span>
+            <span><strong>1st Place</strong>, Vanguards Hackathon</span>
+          </li>
+          <li>
+            <span class="snap-tag tag-sun">ROLE</span>
+            <span>Secretary, AI Editing Tools WG</span>
+          </li>
+          <li>
+            <span class="snap-tag tag-lilac">SPORT</span>
+            <span><strong>Khelo India</strong> Football (MP)</span>
+          </li>
+        </ul>
+      </aside>
+    </section>
+
+    <!-- ========== VIBRANT CSS TICKER STRIP ========== -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>PYTHON</span><i>&#10022;</i>
+        <span>HTML5</span><i>&#10022;</i>
+        <span>CSS3</span><i>&#10022;</i>
+        <span>JAVASCRIPT</span><i>&#10022;</i>
+        <span>GIT &amp; GITHUB</span><i>&#10022;</i>
+        <span>OPEN SOURCE</span><i>&#10022;</i>
+        <span>METABRAINZ</span><i>&#10022;</i>
+        <span>KHELO INDIA</span><i>&#10022;</i>
+        <span>PYTHON</span><i>&#10022;</i>
+        <span>HTML5</span><i>&#10022;</i>
+        <span>CSS3</span><i>&#10022;</i>
+        <span>JAVASCRIPT</span><i>&#10022;</i>
+        <span>GIT &amp; GITHUB</span><i>&#10022;</i>
+        <span>OPEN SOURCE</span><i>&#10022;</i>
+        <span>METABRAINZ</span><i>&#10022;</i>
+        <span>KHELO INDIA</span><i>&#10022;</i>
+      </div>
+    </div>
+
+    <!-- ========== ABOUT ========== -->
+    <section id="about" class="section container">
+      <div class="section-heading">
+        <span class="section-kicker kicker-mint">01 / ABOUT</span>
+        <h2>A bit about me</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="card card-cream">
+          <p>
+            I&rsquo;m a first-year B.Tech Computer Science (AI &amp; Software) student at
+            <strong>Newton School of Technology (S-VYASA), Bengaluru</strong>. Instead of only
+            watching tutorials, I like diving into real codebases, opening pull requests, and
+            learning from real maintainers.
+          </p>
+          <p>
+            At <strong>MetaBrainz Foundation</strong>, I run community announcements across
+            WordPress, Discourse, Mastodon, Bluesky, Matrix, and Discord. I also moderate the
+            Discourse review queue and help coordinate MetaBrainz&rsquo;s first AI Editing Tools
+            Working Group as Secretary.
+          </p>
+        </div>
+
+        <div class="card card-sun">
+          <h3>Outside the terminal</h3>
+          <ul class="fun-list">
+            <li>🎓 <strong>B.Tech CSE (AI / Software)</strong> &mdash; NST (S-VYASA), 2026&ndash;Present</li>
+            <li>🏫 <strong>Class XII</strong> &mdash; Campion School</li>
+            <li>⚽ <strong>Football:</strong> Represented Madhya Pradesh at Khelo India</li>
+            <li>🧘 <strong>Yoga:</strong> 2nd prize, State Yoga Championship</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== EXPERIENCE ========== -->
+    <section id="experience" class="section container">
+      <div class="section-heading">
+        <span class="section-kicker kicker-coral">02 / EXPERIENCE</span>
+        <h2>Where I&rsquo;ve contributed</h2>
+      </div>
+
+      <div class="timeline">
+        <article class="card exp-item accent-coral">
+          <div class="exp-top">
+            <div>
+              <h3>Communications Intern &mdash; MetaBrainz Foundation</h3>
+              <p class="exp-sub">Community Ops &middot; Discourse Moderator &middot; WG Secretary</p>
+            </div>
+            <span class="date-sticker">Dec 2026 &ndash; Present</span>
+          </div>
+          <ul>
+            <li>Coordinate and launch official updates across WordPress, Discourse, Mastodon, Bluesky, Matrix, and Discord.</li>
+            <li>Triage the Discourse review queue as a Moderator, approving real user posts and escalating spam.</li>
+            <li>Serve as Secretary for MetaBrainz&rsquo;s first AI Editing Tools Working Group.</li>
+          </ul>
+        </article>
+
+        <article class="card exp-item accent-cobalt">
+          <div class="exp-top">
+            <div>
+              <h3>Open-Source Contributor &mdash; ListenBrainz</h3>
+              <p class="exp-sub">metabrainz/listenbrainz-server &middot; Python &middot; HTML &middot; GitHub</p>
+            </div>
+            <span class="date-pill-cobalt date-sticker">Nov 2026 &ndash; Present</span>
+          </div>
+          <ul>
+            <li>Shipped <strong>3 merged pull requests</strong> (<code>#3970</code>, <code>#3972</code>, <code>#3985</code>) into production ListenBrainz.</li>
+            <li>Added <code>aria-label</code> playback accessibility (<code>#3970</code>) and handled HTTP <code>204 No Content</code> responses (<code>#3985</code>).</li>
+            <li>Test open PRs locally and take part in review workflows.</li>
+          </ul>
+        </article>
+
+        <article class="card exp-item accent-lilac">
+          <div class="exp-top">
+            <div>
+              <h3>Practice Contributor &mdash; NST Org (JavaScript30)</h3>
+              <p class="exp-sub">HTML &middot; CSS &middot; Git &amp; GitHub</p>
+            </div>
+            <span class="date-sticker">Dec 2026</span>
+          </div>
+          <ul>
+            <li>Completed all 5 structured rounds (<code>PRs #31&ndash;#35</code>) covering HTML form accessibility, branching, and docs.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- ========== PROJECTS ========== -->
+    <section id="projects" class="section container">
+      <div class="projects-header">
+        <div class="section-heading">
+          <span class="section-kicker kicker-cobalt">03 / WORK</span>
+          <h2>Projects &amp; wins</h2>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filter projects">
+          <button class="filter-btn active" type="button" data-filter="all">All</button>
+          <button class="filter-btn" type="button" data-filter="opensource">Open Source</button>
+          <button class="filter-btn" type="button" data-filter="web">Web</button>
+          <button class="filter-btn" type="button" data-filter="python">Python</button>
+        </div>
+      </div>
+
+      <div id="projects-grid" class="projects-grid">
+        <article class="card project-card strip-cobalt" data-category="opensource">
+          <span class="chip-tag tag-cobalt">Open Source</span>
+          <h3>ListenBrainz PRs</h3>
+          <p>
+            Production PRs in <code>listenbrainz-server</code> improving screen-reader accessibility,
+            edge-case API responses, and UI verification.
+          </p>
+          <a href="https://github.com/metabrainz/listenbrainz-server/pulls?q=is%3Apr+author%3Arudyy07" target="_blank" rel="noopener" class="project-link">
+            View PRs &#8599;
+          </a>
+        </article>
+
+        <article class="card project-card strip-coral" data-category="opensource web">
+          <span class="chip-tag tag-coral">1st Place &middot; Hackathon</span>
+          <h3>Vanguards — Team CYPHER</h3>
+          <p>
+            Took home 1st place in Newton School of Technology&rsquo;s first-semester hackathon
+            building fast with Team CYPHER.
+          </p>
+          <span class="project-meta">NST Sem 1 &middot; 2026</span>
+        </article>
+
+        <article class="card project-card strip-mint" data-category="python">
+          <span class="chip-tag tag-mint">Python &middot; Systems</span>
+          <h3>The Digital Detective</h3>
+          <p>
+            Independent learning repo exploring Python scripting, number systems, OS &amp;
+            networking basics, and multi-branch Git workflows.
+          </p>
+          <a href="https://github.com/rudyy07/digital-detective-8523" target="_blank" rel="noopener" class="project-link">
+            View Repo &#8599;
+          </a>
+        </article>
+
+        <article class="card project-card strip-sun" data-category="web">
+          <span class="chip-tag tag-sun">HTML &middot; CSS</span>
+          <h3>LLM Pipeline Explorer</h3>
+          <p>
+            Responsive single-page visual guide built with semantic HTML and bold CSS card layouts
+            to break down LLM pipelines cleanly.
+          </p>
+          <a href="https://github.com/rudyy07/llm-pipeline-explorer" target="_blank" rel="noopener" class="project-link">
+            View Repo &#8599;
+          </a>
+        </article>
+
+        <article class="card project-card strip-lilac" data-category="python">
+          <span class="chip-tag tag-lilac">Python</span>
+          <h3>Python Mini Projects</h3>
+          <p>
+            Fun, zero-dependency Python mini projects built to sharpen problem solving, loops,
+            functions, and clean terminal UIs.
+          </p>
+          <a href="https://github.com/rudyy07/python-mini-project" target="_blank" rel="noopener" class="project-link">
+            View Repo &#8599;
+          </a>
+        </article>
+
+        <article class="card project-card strip-pink" data-category="web opensource">
+          <span class="chip-tag tag-pink">Web &middot; Git</span>
+          <h3>JavaScript30 PRs</h3>
+          <p>
+            Five structured practice pull requests focused on HTML accessibility fixes, clean Git
+            branches, and readable PR descriptions.
+          </p>
+          <a href="https://github.com/rudyy07/JavaScript30" target="_blank" rel="noopener" class="project-link">
+            View Repo &#8599;
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <!-- ========== SKILLS ========== -->
+    <section id="skills" class="section container">
+      <div class="section-heading">
+        <span class="section-kicker kicker-lilac">04 / TOOLKIT</span>
+        <h2>What I work with</h2>
+      </div>
+
+      <div class="sticker-wall">
+        <span class="skill-sticker bg-sun">Python</span>
+        <span class="skill-sticker bg-coral">HTML5</span>
+        <span class="skill-sticker bg-cobalt">CSS3</span>
+        <span class="skill-sticker bg-mint">JavaScript (Basics)</span>
+        <span class="skill-sticker bg-lilac">Git</span>
+        <span class="skill-sticker bg-pink">GitHub</span>
+        <span class="skill-sticker bg-cream">Command Line</span>
+        <span class="skill-sticker bg-mint">Pull Requests &amp; Reviews</span>
+        <span class="skill-sticker bg-sun">Documentation</span>
+        <span class="skill-sticker bg-cobalt">Web Accessibility</span>
+        <span class="skill-sticker bg-coral">OS &amp; Networking Basics</span>
+        <span class="skill-sticker bg-lilac">Number Systems</span>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section id="contact" class="section container">
+      <div class="contact-banner">
+        <span class="section-kicker kicker-sun">05 / SAY HI</span>
+        <h2>Let&rsquo;s build something cool.</h2>
+        <p>
+          Always up to chat about open source, first-year projects, or new things to learn.
+        </p>
+
+        <div class="contact-links">
+          <a href="mailto:rudrakshsitoke@gmail.com" class="btn btn-sun">Email Me</a>
+          <button id="copy-email" type="button" class="btn btn-white">Copy Email</button>
+          <a href="assets/Rudraksh_Sitoke_Resume.pdf" target="_blank" rel="noopener" class="btn btn-mint">Resume &#8599;</a>
+          <a href="https://github.com/rudyy07" target="_blank" rel="noopener" class="btn btn-white">GitHub</a>
+          <a href="https://www.linkedin.com/in/rudraksh-sitoke-186b003ba" target="_blank" rel="noopener" class="btn btn-white">LinkedIn</a>
+        </div>
+        <p id="copy-status" class="copy-status" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <p>&copy; <span id="year"></span> Rudraksh Sitoke &mdash; hand-coded with HTML, CSS &amp; JS.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
